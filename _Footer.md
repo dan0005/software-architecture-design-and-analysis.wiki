@@ -1,1 +1,1 @@
-by Daniel Newton
+Software Architecture Design and Analysis (SADA)
