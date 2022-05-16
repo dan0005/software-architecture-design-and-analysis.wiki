@@ -6,7 +6,7 @@ appears”…
 quickly it will be repaired;
 - a usability QA annotation might describe how easy it is to learn this function.
 
-### 6 parts
+### 6 part structure
 1. Stimulus source
 2. Stimulus
 3. Environment
