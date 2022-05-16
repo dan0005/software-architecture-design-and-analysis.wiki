@@ -1,1 +1,4 @@
-Welcome to the Software-Architecture-Design-and-Analysis wiki!
+### Architecture-Centric Approach
+- business goals
+- quality attributes
+- architectural 
