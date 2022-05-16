@@ -11,4 +11,5 @@ quickly it will be repaired;
 2. Stimulus
 3. Environment
 4. Response
-5. Response measure
+5. Artifact
+6. Response measure
