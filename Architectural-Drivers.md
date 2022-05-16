@@ -1,2 +1,5 @@
 - Design purpose
-- Quality Att
+- Quality attribute requirements
+- Primary functional requirements
+- Architectural concerns
+- Constraints
