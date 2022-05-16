@@ -1,1 +1,11 @@
-- placeholder
+- Experience-based analogy
+- Back-of-the-envelope analysis
+- Thought experiments
+- Reflective questions
+- Tactics-based questionnaires
+- Checklists
+- Scenario-based analysis
+- Analytic models
+- Simulations
+- Prototypes
+- Instrumentation of fielded systems
