@@ -11,4 +11,3 @@
   - [QAW](https://github.com/dan0005/software-architecture-design-and-analysis/wiki/Quality-Attribute-Workshop-(QAW))
   - [ADD](https://github.com/dan0005/software-architecture-design-and-analysis/wiki/Attribute-Driven-Design-(ADD))
   - [ATAM](https://github.com/dan0005/software-architecture-design-and-analysis/wiki/Architecture-Tradeoff-Analysis-Method-(ATAM))
-  - 
