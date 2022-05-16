@@ -5,3 +5,5 @@
   - [Quality Attribute Scenarios](https://github.com/dan0005/software-architecture-design-and-analysis/wiki/Quality-Attribute-Scenarios)
   - [Constraints](https://github.com/dan0005/software-architecture-design-and-analysis/wiki/Constraints)
 - [Techniques for Analysis](https://github.com/dan0005/software-architecture-design-and-analysis/wiki/Techniques-for-Analysis)
+  - [Checklists](https://github.com/dan0005/software-architecture-design-and-analysis/wiki/Checklists)
+  - [Scenario-Based Analysis](https://github.com/dan0005/software-architecture-design-and-analysis/wiki/Scenario-Based-Analysis)
