@@ -8,6 +8,6 @@
   - [Checklists](https://github.com/dan0005/software-architecture-design-and-analysis/wiki/Checklists)
   - [Scenario-Based Analysis](https://github.com/dan0005/software-architecture-design-and-analysis/wiki/Scenario-Based-Analysis)
 - Methods
-  - [QAW](https://github.com/dan0005/software-architecture-design-and-analysis/wiki/Quality-Attribute-Workshop-(QAW))
-  - [ADD](https://github.com/dan0005/software-architecture-design-and-analysis/wiki/Attribute-Driven-Design-(ADD))
-  - [ATAM](https://github.com/dan0005/software-architecture-design-and-analysis/wiki/Architecture-Tradeoff-Analysis-Method-(ATAM))
+  - [Quality Attribute Workshop (QAW)](https://github.com/dan0005/software-architecture-design-and-analysis/wiki/Quality-Attribute-Workshop-(QAW))
+  - [Attribute-Driven Design (ADD)](https://github.com/dan0005/software-architecture-design-and-analysis/wiki/Attribute-Driven-Design-(ADD))
+  - [Architecture Tradeoff Analysis Method (ATAM)](https://github.com/dan0005/software-architecture-design-and-analysis/wiki/Architecture-Tradeoff-Analysis-Method-(ATAM))
